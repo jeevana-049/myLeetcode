@@ -6,12 +6,10 @@ class Solution {
             int a = nums[i];
             int b = target - a;
             if(mp.containsKey(b)) {
-                ts[1] = mp.get(b);
-                ts[0] = i;
-                break;
+                return new int[] {mp.get(b),i};
             }
             mp.put(a,i);
         }
-        return ts;
+        return new int[0];
     }
 }
