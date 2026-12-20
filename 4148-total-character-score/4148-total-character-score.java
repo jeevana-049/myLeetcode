@@ -9,7 +9,7 @@ class Solution {
         for(int i = 0; i < chars.length(); i++) {
             char ch = chars.charAt(i);
             if(mp.containsKey(ch)) {
-                cs += mp.get(ch) >= limits[i] ? limits[i] : mp.get(ch);
+                cs += Math.min(mp.get(ch), limits[i]);
             }
         }
         return cs;
