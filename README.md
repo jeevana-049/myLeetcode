@@ -658,6 +658,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/jeevana-049/myLeetcode/tree/master/0207-course-schedule) |
+| [1791-find-center-of-star-graph](https://github.com/jeevana-049/myLeetcode/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/jeevana-049/myLeetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Newton's Method
 |  |
